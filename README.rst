@@ -154,3 +154,13 @@ Discuss
 -------
 
 Feel free to post any questions or comments to the `annoy-user <https://groups.google.com/group/annoy-user>`__ group. I'm `@fulhack <https://twitter.com/fulhack>`__ on Twitter.
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：spotify/annoy（未归档，实质停更，末次提交 2025-10）
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：近似最近邻检索经典实现的保存样本：随机投影森林索引、内存映射存储与多语言绑定，对真值向量索引的工程取舍有直接参考价值
